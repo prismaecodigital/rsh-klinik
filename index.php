@@ -415,13 +415,19 @@
           <div id="tab-vaksin" class="tab-content bg-slate-50 p-8 md:p-10 rounded-3xl border border-slate-100">
             <div class="flex items-center gap-4 mb-6">
               <div class="p-3 bg-brand text-white rounded-xl"><i data-lucide="shield" class="w-8 h-8"></i></div>
-              <h3 class="text-2xl font-bold text-slate-900">Perlindungan Kesehatan untuk Anda dan Keluarga</h3>
+              <h3 class="text-2xl font-bold text-slate-900">Vaksin Influenza &amp; Pneumonia</h3>
             </div>
-            <p class="text-lg text-slate-600 mb-6">Klinik RUKUN Medika menyediakan layanan vaksinasi bagi masyarakat
-              sesuai kebutuhan dan ketersediaan vaksin.</p>
+            <p class="text-lg text-slate-600 mb-6">Klinik RUKUN Medika menyediakan layanan vaksin influenza dan vaksin
+              pneumonia untuk membantu melindungi Anda dan keluarga dari infeksi saluran pernapasan.</p>
+            <ul class="space-y-3 mb-6">
+              <li class="flex items-start gap-3 text-slate-700 font-medium"><i data-lucide="check"
+                  class="w-5 h-5 text-brand shrink-0 mt-0.5"></i> Vaksin influenza untuk perlindungan dari virus influenza musiman</li>
+              <li class="flex items-start gap-3 text-slate-700 font-medium"><i data-lucide="check"
+                  class="w-5 h-5 text-brand shrink-0 mt-0.5"></i> Vaksin pneumonia (pneumokokus) untuk perlindungan dari bakteri penyebab pneumonia</li>
+            </ul>
             <p class="text-lg text-slate-600 mb-8">Konsultasikan terlebih dahulu dengan tim kami untuk mengetahui jenis
-              vaksin, jadwal, dan ketersediaannya.</p>
-            <a href="https://wa.me/6281310882505?text=Halo%20Klinik%20RUKUN%20Medika,%20saya%20ingin%20menanyakan%20ketersediaan%20vaksin."
+              vaksin, jadwal, dan ketersediaannya. Pemberian vaksin disesuaikan dengan kondisi dan indikasi dokter.</p>
+            <a href="https://wa.me/6281310882505?text=Halo%20Klinik%20RUKUN%20Medika,%20saya%20ingin%20menanyakan%20ketersediaan%20vaksin%20influenza%20dan%20pneumonia."
               class="btn bg-brand hover:bg-brand-hover text-white px-8 rounded-full font-bold text-lg inline-flex gap-2 w-full sm:w-auto shadow-md">
               <i data-lucide="message-circle"></i> Tanyakan Ketersediaan Vaksin
             </a>
@@ -676,12 +682,12 @@
         <details class="group bg-slate-50 border border-slate-100 rounded-2xl open:bg-brand-light transition-colors">
           <summary
             class="flex justify-between items-center font-bold cursor-pointer list-none p-6 text-slate-900 group-open:text-brand">
-            <span>Apakah tersedia vaksinasi?</span>
+            <span>Apakah tersedia vaksin influenza dan pneumonia?</span>
             <span class="transition group-open:rotate-180"><i data-lucide="chevron-down" class="w-5 h-5"></i></span>
           </summary>
           <div class="text-slate-600 pb-6 px-6 leading-relaxed">
-            Ya. Layanan vaksinasi tersedia sesuai kebutuhan dan stok vaksin. Hubungi klinik untuk menanyakan jenis
-            vaksin yang tersedia.
+            Ya. Klinik RUKUN Medika menyediakan vaksin influenza dan vaksin pneumonia sesuai kebutuhan dan ketersediaan
+            stok. Hubungi klinik untuk menanyakan jadwal dan ketersediaan vaksin.
           </div>
         </details>
 
