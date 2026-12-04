@@ -1,0 +1,56 @@
+@import 'tailwindcss';
+
+@source '../../vendor/laravel/framework/src/Illuminate/Pagination/resources/views/*.blade.php';
+@source '../../storage/framework/views/*.php';
+
+@theme {
+    --font-sans: 'Plus Jakarta Sans', sans-serif;
+    --color-brand: #2E99A3;
+    --color-brand-light: #EAF5F6;
+    --color-brand-hover: #247A83;
+    --color-brand-dark: #1C5E65;
+    --shadow-soft: 0 4px 40px -2px rgba(46, 153, 163, 0.08);
+}
+
+@layer base {
+    *,
+    ::before,
+    ::after {
+        border-color: var(--color-slate-200);
+    }
+
+    html {
+        font-size: 16px;
+        transition: font-size 0.3s ease;
+    }
+
+    details > summary {
+        list-style: none;
+    }
+
+    details > summary::-webkit-details-marker {
+        display: none;
+    }
+
+    button,
+    a.btn {
+        min-height: 48px;
+        min-width: 48px;
+        display: inline-flex;
+        align-items: center;
+        justify-content: center;
+    }
+}
+
+@layer components {
+    .tab-content {
+        display: none;
+        opacity: 0;
+        transition: opacity 0.3s ease-in-out;
+    }
+
+    .tab-content.active {
+        display: block;
+        opacity: 1;
+    }
+}
