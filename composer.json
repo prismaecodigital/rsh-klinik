@@ -7,8 +7,12 @@
     "license": "MIT",
     "require": {
         "php": "^8.5",
+        "inertiajs/inertia-laravel": "^2.0",
         "laravel/framework": "^13.17",
-        "laravel/tinker": "^3.0"
+        "laravel/tinker": "^3.0",
+        "spatie/laravel-medialibrary": "^11.23",
+        "spatie/laravel-translatable": "6.14.1",
+        "tightenco/ziggy": "^2.7"
     },
     "require-dev": {
         "fakerphp/faker": "^1.23",
@@ -25,7 +29,10 @@
             "App\\": "app/",
             "Database\\Factories\\": "database/factories/",
             "Database\\Seeders\\": "database/seeders/"
-        }
+        },
+        "files": [
+            "app/Helper/Helper.php"
+        ]
     },
     "autoload-dev": {
         "psr-4": {

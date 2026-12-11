@@ -1,0 +1,1 @@
+import{n as e}from"./DashboardLayout-BdGfSzwV.js";function t({permission:t,superadmin:n=!1,fallback:r=null,children:i}){let{can:a,isSuperadmin:o}=e();return(n?o:a(t))?i:r}export{t};
