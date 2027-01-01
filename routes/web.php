@@ -7,9 +7,12 @@ use App\Http\Controllers\Admin\FaqController;
 use App\Http\Controllers\Admin\SubmissionController;
 use App\Http\Controllers\Admin\UserController;
 use App\Http\Controllers\LandingController;
+use App\Http\Controllers\PublicArticleController;
 use Illuminate\Support\Facades\Route;
 
 Route::get('/', [LandingController::class, 'index'])->name('home');
+Route::get('/artikel', [PublicArticleController::class, 'index'])->name('articles.index');
+Route::get('/artikel/{slug}', [PublicArticleController::class, 'show'])->name('articles.show');
 
 require __DIR__.'/auth.php';
 
