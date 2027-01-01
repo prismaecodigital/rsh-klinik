@@ -406,7 +406,7 @@ Recommended layout:
 Ya. Klinik RUKUN Medika terbuka untuk masyarakat umum dan keluarga di Sentul, Babakan Madang, Bogor dan sekitarnya.
 
 ### Apakah Klinik RUKUN Medika menerima BPJS?
-Saat ini Klinik RUKUN Medika belum melayani pasien BPJS Kesehatan.
+Ya. Klinik RUKUN Medika sudah melayani pasien BPJS Kesehatan.
 
 ### Apakah tersedia dokter umum setiap hari?
 Dokter umum tersedia Senin sampai Sabtu pukul 08.00–20.00, terbagi dalam dua jadwal dokter.
@@ -631,7 +631,7 @@ These points are present in the source and should be verified with the clinic be
 - Confirm the exact Google Maps location/link.
 - Confirm Instagram handle.
 - Confirm whether WhatsApp is used for reservation, consultation, or both.
-- Confirm current BPJS status before publication.
+- BPJS status (confirmed): the clinic accepts BPJS Kesehatan patients.
 - Confirm the “Akreditasi Paripurna” claim and whether a certificate/badge can be displayed.
 - Confirm accessibility claims, especially wheelchair access.
 

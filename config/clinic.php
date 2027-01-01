@@ -271,7 +271,7 @@ return [
         'title' => 'Pertanyaan Sering Diajukan (FAQ)',
         'items' => [
             ['question' => 'Apakah Klinik RUKUN Medika menerima pasien umum?', 'answer' => 'Ya. Klinik RUKUN Medika terbuka untuk masyarakat umum dan keluarga di Sentul, Babakan Madang, Bogor dan sekitarnya.'],
-            ['question' => 'Apakah Klinik RUKUN Medika menerima BPJS?', 'answer' => 'Saat ini Klinik RUKUN Medika belum melayani pasien BPJS Kesehatan.'],
+            ['question' => 'Apakah Klinik RUKUN Medika menerima BPJS?', 'answer' => 'Ya. Klinik RUKUN Medika sudah melayani pasien BPJS Kesehatan.'],
             ['question' => 'Apakah tersedia dokter umum setiap hari?', 'answer' => 'Dokter umum tersedia Senin sampai Sabtu pukul 08.00–20.00, terbagi dalam dua jadwal dokter.'],
             ['question' => 'Apakah tersedia dokter gigi di Klinik RUKUN Medika?', 'answer' => 'Ya. Poli gigi menyediakan pemeriksaan gigi, pembersihan karang gigi, penambalan, pencabutan, pembuatan gigi tiruan dan layanan kesehatan gigi lainnya.'],
             ['question' => 'Apakah bisa melakukan fisioterapi di Klinik RUKUN Medika?', 'answer' => 'Ya. Klinik RUKUN Medika menyediakan layanan fisioterapi untuk membantu pemulihan fungsi gerak, mobilitas dan berbagai kondisi yang membutuhkan rehabilitasi fisik.'],
