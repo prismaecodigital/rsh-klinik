@@ -4,6 +4,8 @@ namespace App\Models;
 
 use Database\Factories\ArticleFactory;
 use Illuminate\Database\Eloquent\Attributes\Fillable;
+use Illuminate\Database\Eloquent\Attributes\Scope;
+use Illuminate\Database\Eloquent\Builder;
 use Illuminate\Database\Eloquent\Factories\HasFactory;
 use Illuminate\Database\Eloquent\Model;
 use Illuminate\Database\Eloquent\Relations\BelongsTo;
@@ -31,6 +33,15 @@ class Article extends Model implements HasMedia
         return [
             'published_at' => 'datetime',
         ];
+    }
+
+    /**
+     * Limit the query to articles that visitors are allowed to read.
+     */
+    #[Scope]
+    protected function published(Builder $query): void
+    {
+        $query->where('status', 'published')->where('published_at', '<=', now());
     }
 
     public function registerMediaCollections(): void

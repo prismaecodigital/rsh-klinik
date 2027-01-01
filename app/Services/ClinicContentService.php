@@ -8,7 +8,7 @@ use Illuminate\Support\Collection;
 class ClinicContentService
 {
     /**
-     * @return array{seo: array<string, string>, brandName: string, navLinks: Collection<int, array<string, string>>, navCta: array<string, mixed>, hero: array<string, mixed>, trust: array<string, mixed>, services: Collection<int, array<string, mixed>>, doctors: array<string, mixed>, whyUs: array<string, mixed>, faq: array<string, mixed>, location: array<string, mixed>, contact: array<string, string>, year: int}
+     * @return array{seo: array<string, string>, brandName: string, navLinks: Collection<int, array<string, mixed>>, navCta: array<string, mixed>, hero: array<string, mixed>, trust: array<string, mixed>, services: Collection<int, array<string, mixed>>, doctors: array<string, mixed>, whyUs: array<string, mixed>, faq: array<string, mixed>, location: array<string, mixed>, contact: array<string, string>, year: int}
      */
     public function landingData(?CarbonInterface $now = null): array
     {
@@ -32,12 +32,38 @@ class ClinicContentService
     }
 
     /**
-     * @return Collection<int, array{id: string, label: string, href: string}>
+     * Data the shared public layout needs on pages other than the landing page.
+     *
+     * @return array<string, mixed>
      */
-    public function navLinks(): Collection
+    public function layoutData(): array
     {
+        return [
+            'seo' => config('clinic.seo'),
+            'brandName' => config('clinic.brand.name'),
+            'navLinks' => $this->navLinks(route('home')),
+            'navCta' => $this->resolveCta(config('clinic.nav.cta')),
+            'contact' => $this->contact(),
+            'year' => now(config('clinic.hours.timezone'))->year,
+        ];
+    }
+
+    /**
+     * Menu entries with their URLs. An entry with children is a dropdown.
+     *
+     * @return Collection<int, array<string, mixed>>
+     */
+    public function navLinks(string $baseUrl = ''): Collection
+    {
+        $resolve = fn (array $link): array => [
+            ...$link,
+            'href' => isset($link['route']) ? route($link['route']) : $baseUrl.'#'.$link['id'],
+        ];
+
         return collect(config('clinic.nav.links'))
-            ->map(fn (array $link): array => [...$link, 'href' => '#'.$link['id']]);
+            ->map(fn (array $link): array => isset($link['children'])
+                ? [...$link, 'children' => array_map($resolve, $link['children'])]
+                : $resolve($link));
     }
 
     /**
